@@ -22,14 +22,17 @@ Levels are not assessed yet.
 Ethereum and smart contracts, tokens and stablecoins, DeFi, scaling (L2s),
 security and scams.
 
-## Pending question (diagnostic 2)
+## Pending question (diagnostic 3)
 
-"Suppose we remove the bank, and the record of who owns what is a public list that
-thousands of strangers each keep a copy of. Anyone can send them a message. You
-receive: 'Move 5 coins from Alice to Bob.' How could you be sure Alice really sent
-it, given that she has no password stored with anyone and you have never met her?"
+"Alice has exactly 5 coins. She signs one message giving them to Bob and another
+giving the same 5 coins to Carol, and sends both at once. Both signatures are valid.
+Some of the thousands of list keepers hear Bob's message first, others hear Carol's
+first. What happens, and how could they all end up agreeing without anyone in charge?"
 
 ## Misconceptions and notes
 
 - D1 (subskill 1): correct. Identified reuse of the same digital money and the
   bank as the single party that records and updates balances.
+- D2 (subskill 3): named private-key signing. Not yet probed: how others verify it,
+  and why the signature cannot be forged or reused.
+- Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).

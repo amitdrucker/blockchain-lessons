@@ -11,3 +11,9 @@
   controls the whole operation logging and modifying source and target sums"
 - Assessment: correct (this is double spending).
 - Asked diagnostic question 2. Awaiting answer.
+
+### Diagnostic 2: authorization without a password
+
+- Answer: "alice signs the message with her private key"
+- Assessment: right mechanism; verification not yet explained.
+- Asked diagnostic question 3. Awaiting answer.
