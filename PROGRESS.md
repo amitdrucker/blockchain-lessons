@@ -22,15 +22,14 @@ Levels are not assessed yet.
 Ethereum and smart contracts, tokens and stablecoins, DeFi, scaling (L2s),
 security and scams.
 
-## Pending question (diagnostic 1)
+## Pending question (diagnostic 2)
 
-"If I email you a photo, we both end up with a copy. Now suppose 'money' were just a
-digital file that I could send you. What goes wrong, and how does an ordinary bank
-prevent that problem today?"
-
-Answer from memory, without looking anything up. "I don't know" is fine; a rough
-guess with reasoning is better.
+"Suppose we remove the bank, and the record of who owns what is a public list that
+thousands of strangers each keep a copy of. Anyone can send them a message. You
+receive: 'Move 5 coins from Alice to Bob.' How could you be sure Alice really sent
+it, given that she has no password stored with anyone and you have never met her?"
 
 ## Misconceptions and notes
 
-None yet.
+- D1 (subskill 1): correct. Identified reuse of the same digital money and the
+  bank as the single party that records and updates balances.
