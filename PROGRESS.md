@@ -2,8 +2,8 @@
 
 Topic: Blockchain and crypto
 Target level: 4/5 per subskill (skill default)
-Phase: diagnostic (about 4 questions, one at a time; no teaching until it is done)
-Last updated: 2026-12-23
+Phase: diagnostic (5 questions, one at a time; no teaching until it is done)
+Last updated: 2026-12-25
 
 ## Branch A: how blockchains work (current)
 
@@ -22,12 +22,13 @@ Levels are not assessed yet.
 Ethereum and smart contracts, tokens and stablecoins, DeFi, scaling (L2s),
 security and scams.
 
-## Pending question (diagnostic 3)
+## Pending question (diagnostic 4)
 
-"Alice has exactly 5 coins. She signs one message giving them to Bob and another
-giving the same 5 coins to Carol, and sends both at once. Both signatures are valid.
-Some of the thousands of list keepers hear Bob's message first, others hear Carol's
-first. What happens, and how could they all end up agreeing without anyone in charge?"
+"Suppose they settle it by majority vote. Every computer gets one vote, Bob or Carol,
+and the most votes wins. Anyone can join the network, with no sign-up or ID check.
+Alice wants to cheat. How could she break this vote?"
+
+Then diagnostic 5 (last): hashes and tampering with old history (subskills 2 and 5).
 
 ## Misconceptions and notes
 
@@ -35,4 +36,6 @@ first. What happens, and how could they all end up agreeing without anyone in ch
   bank as the single party that records and updates balances.
 - D2 (subskill 3): named private-key signing. Not yet probed: how others verify it,
   and why the signature cannot be forged or reused.
+- D3 (subskill 6): partial. Saw that the ledgers diverge and that keepers must share
+  transactions and agree on one source of truth. Gave no mechanism for how they agree.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).

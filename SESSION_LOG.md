@@ -17,3 +17,16 @@
 - Answer: "alice signs the message with her private key"
 - Assessment: right mechanism; verification not yet explained.
 - Asked diagnostic question 3. Awaiting answer.
+
+## 2026-12-25: session 2
+
+### Diagnostic 3: conflicting transactions
+
+- Question: Alice signs the same 5 coins to both Bob and Carol; keepers hear them in
+  different orders. What happens, and how could they agree with no one in charge?
+- Answer: "some computers will increase carlos in their ledgers and some bobs money. in
+  order to prevent such mixups they should pass around the transaction and agree on the
+  'source of truth'"
+- Assessment: partial. Divergence is correct, and so is the need for agreement; how they
+  would agree is missing.
+- Asked diagnostic question 4 (majority vote). Awaiting answer.
