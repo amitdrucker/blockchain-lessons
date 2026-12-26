@@ -30,3 +30,13 @@
 - Assessment: partial. Divergence is correct, and so is the need for agreement; how they
   would agree is missing.
 - Asked diagnostic question 4 (majority vote). Awaiting answer.
+
+## 2026-12-26: session 2, continued
+
+### Diagnostic 4: breaking a one-computer-one-vote majority
+
+- Question: keepers settle it by majority vote, one vote per computer, and anyone can
+  join with no ID check. How could Alice break the vote?
+- Answer: "generate multiple instances of machines that will vote?"
+- Assessment: correct (this is a Sybil attack).
+- Asked diagnostic question 5 (detecting a changed old payment). Awaiting answer.
