@@ -53,3 +53,13 @@
   missing.
 - Diagnostic complete. Set provisional levels (see `PROGRESS.md`), overall 11/35.
 - Started teaching subskill 2. Asked the "sum of amounts" hash question. Awaiting answer.
+
+### Hash functions, check 1: the "sum of amounts" hash
+
+- Question: if the hash is the sum of all payment amounts, how could the stranger change
+  the history without being caught, and what must a real hash guarantee to stop that?
+- Answer: "modify the sums as long as the total sum remains the same. a real hash has to
+  be one directional. x->y but y cannot lead to x"
+- Assessment: partial. The attack is correct. One-wayness is a real hash property, but it
+  is not the one that stops this attack. Level stays 2/5.
+- Asked whether the sum hash is already one-directional. Awaiting answer.

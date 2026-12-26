@@ -24,10 +24,9 @@ security and scams.
 
 ## Pending question (teaching, subskill 2)
 
-"Your definition: a short string representing larger text by some algorithm. Here is an
-algorithm that fits it: add up all the payment amounts. The history is 'Alice pays Bob 5,
-Carol pays Dan 3', so its hash is 8. How could the stranger change this history without
-being caught, and what must a real hash function guarantee to stop that?"
+"Test one-directional on the sum hash. I give you only the hash, 8. Can you work out the
+original history from it? Then look at your own attack again: what did the stranger
+actually have to find, and what must a real hash guarantee about that?"
 
 ## Misconceptions and notes
 
@@ -42,4 +41,7 @@ being caught, and what must a real hash function guarantee to stop that?"
 - D5 (subskills 2, 5): partial. Knew that a hash commits to all prior history. Placed it
   in each signed transaction; told that it sits in each block, as the previous block's
   hash. Hash definition covers only "short string from larger text"; no properties given.
+- Hash check 1 (subskill 2): partial. Found the same-sum attack. Named one-wayness as the
+  protection, but that does not stop this attack; collision / second-preimage resistance
+  not yet stated (attempt 1).
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).
