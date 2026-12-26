@@ -2,35 +2,32 @@
 
 Topic: Blockchain and crypto
 Target level: 4/5 per subskill (skill default)
-Phase: diagnostic (5 questions, one at a time; no teaching until it is done)
+Phase: teaching. Diagnostic done. Current focus: subskill 2 (hash functions)
 Last updated: 2026-12-26
 
 ## Branch A: how blockchains work (current)
 
-Levels are not assessed yet.
+Starting levels are provisional, placed from one diagnostic question each at most.
 
-1. The problem: digital money without a trusted middleman
-2. Cryptographic hash functions
-3. Public keys and digital signatures
-4. Transactions and state (who owns what)
-5. Blocks and the chain
-6. Consensus (proof of work, proof of stake, forks, finality)
-7. Incentives and attacks
+1. The problem: digital money without a trusted middleman: 2/5
+2. Cryptographic hash functions: 2/5 (current focus)
+3. Public keys and digital signatures: 2/5
+4. Transactions and state (who owns what): 1/5 (not tested directly)
+5. Blocks and the chain: 2/5
+6. Consensus (proof of work, proof of stake, forks, finality): 1/5
+7. Incentives and attacks: 1/5
 
 ## Branch B: what's built on top (later)
 
 Ethereum and smart contracts, tokens and stablecoins, DeFi, scaling (L2s),
 security and scams.
 
-## Pending question (diagnostic 5, last)
+## Pending question (teaching, subskill 2)
 
-"The history of payments is stored in blocks, each holding a batch of transactions, in
-order. You join the network and download the full history from a stranger. The stranger
-has secretly changed one payment from two years ago. How could the way the blocks are
-built make that change easy to detect? If you know what a hash is, say what it does and
-where it fits."
-
-Then show the initial skill map, propose where to start, and begin teaching.
+"Your definition: a short string representing larger text by some algorithm. Here is an
+algorithm that fits it: add up all the payment amounts. The history is 'Alice pays Bob 5,
+Carol pays Dan 3', so its hash is 8. How could the stranger change this history without
+being caught, and what must a real hash function guarantee to stop that?"
 
 ## Misconceptions and notes
 
@@ -42,4 +39,7 @@ Then show the initial skill map, propose where to start, and begin teaching.
   transactions and agree on one source of truth. Gave no mechanism for how they agree.
 - D4 (subskills 6, 7): correct, phrased as a question. One person can run many machines
   and outvote everyone. Not yet probed: what could make votes costly to fake.
+- D5 (subskills 2, 5): partial. Knew that a hash commits to all prior history. Placed it
+  in each signed transaction; told that it sits in each block, as the previous block's
+  hash. Hash definition covers only "short string from larger text"; no properties given.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).

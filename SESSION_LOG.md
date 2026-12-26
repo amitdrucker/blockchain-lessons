@@ -40,3 +40,16 @@
 - Answer: "generate multiple instances of machines that will vote?"
 - Assessment: correct (this is a Sybil attack).
 - Asked diagnostic question 5 (detecting a changed old payment). Awaiting answer.
+
+### Diagnostic 5: detecting a changed old payment
+
+- Question: a stranger sends you the full history with one old payment changed. How could
+  the way blocks are built make that easy to detect? What does a hash do, and where does
+  it fit?
+- Answer: "each signed transaction contains a hash of all the history up until then. a
+  hash is a short string repersenting larger text by some algorithm"
+- Assessment: partial. Committing to all prior history by hash is the key idea. The hash
+  sits in each block, not each transaction, and the properties that make a hash safe are
+  missing.
+- Diagnostic complete. Set provisional levels (see `PROGRESS.md`), overall 11/35.
+- Started teaching subskill 2. Asked the "sum of amounts" hash question. Awaiting answer.
