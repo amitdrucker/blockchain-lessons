@@ -24,10 +24,11 @@ security and scams.
 
 ## Pending question (teaching, subskill 2)
 
-"You just joined and want to check the stranger's history against its hash. What do you
-need to know to do that check? Anyone can join, including the attacker, so can the
-algorithm stay secret? If not: the attacker has the algorithm, the real history and its
-hash. What exactly must still be too hard for them to do?"
+"Someone shortens SHA-256 to save space: they keep only the first 2 characters of the
+result. Each character has 16 possible values, so there are 256 possible hashes. The
+attacker still can't predict or steer the output. How could they get a changed history
+with the same hash anyway, about how many tries would it take, and why does that fail
+against the full 64 characters?"
 
 ## Misconceptions and notes
 
@@ -49,4 +50,9 @@ hash. What exactly must still be too hard for them to do?"
   the attacker. Misconception to clear: the algorithm is public, because everyone must be
   able to verify. Did not address whether 8 reveals the history (attempt 2; explain
   directly if the next attempt also misses, then re-test from another angle).
+- Hash check 3 (subskill 2): partial. Said the output should be too complicated to predict
+  from the input. Unpredictability is right in spirit, but anyone can run the algorithm.
+  Then told directly: public and fast to compute, same input gives same hash, and a
+  different input with the same hash must be infeasible to find. Needs unprompted recall
+  later before any level rise.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).

@@ -74,3 +74,14 @@
   too. Level stays 2/5.
 - Asked who needs the algorithm, and what must be hard even when it is known. Awaiting
   answer.
+
+### Hash functions, check 3: what must stay hard
+
+- Question: a newcomer must check the hash, and anyone can join, so can the algorithm stay
+  secret? If not, what must be too hard for an attacker who knows it?
+- Answer: "the algorithm should be very complicated that we could never manage to predict
+  it's result by providing input"
+- Assessment: partial. Unpredictable output is the right intuition, but anyone can compute
+  the result by running the algorithm. Third miss on the target property, so explained it
+  directly (hard to find a different input with the same hash). Level stays 2/5.
+- Re-testing from another angle: a hash cut to 2 characters. Awaiting answer.
