@@ -24,9 +24,10 @@ security and scams.
 
 ## Pending question (teaching, subskill 2)
 
-"Test one-directional on the sum hash. I give you only the hash, 8. Can you work out the
-original history from it? Then look at your own attack again: what did the stranger
-actually have to find, and what must a real hash guarantee about that?"
+"You just joined and want to check the stranger's history against its hash. What do you
+need to know to do that check? Anyone can join, including the attacker, so can the
+algorithm stay secret? If not: the attacker has the algorithm, the real history and its
+hash. What exactly must still be too hard for them to do?"
 
 ## Misconceptions and notes
 
@@ -44,4 +45,8 @@ actually have to find, and what must a real hash guarantee about that?"
 - Hash check 1 (subskill 2): partial. Found the same-sum attack. Named one-wayness as the
   protection, but that does not stop this attack; collision / second-preimage resistance
   not yet stated (attempt 1).
+- Hash check 2 (subskill 2): incorrect. Suggested keeping the hash algorithm secret from
+  the attacker. Misconception to clear: the algorithm is public, because everyone must be
+  able to verify. Did not address whether 8 reveals the history (attempt 2; explain
+  directly if the next attempt also misses, then re-test from another angle).
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).

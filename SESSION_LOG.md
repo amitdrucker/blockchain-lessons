@@ -63,3 +63,14 @@
 - Assessment: partial. The attack is correct. One-wayness is a real hash property, but it
   is not the one that stops this attack. Level stays 2/5.
 - Asked whether the sum hash is already one-directional. Awaiting answer.
+
+### Hash functions, check 2: what the attacker has to find
+
+- Question: can you recover the history from the hash 8 alone? In your own attack, what
+  did the stranger have to find, and what must a real hash guarantee about that?
+- Answer: "he has the find the hash algorithm. perhaps the attacker should not know the
+  algorithm?"
+- Assessment: incorrect. A secret algorithm would stop honest newcomers from verifying
+  too. Level stays 2/5.
+- Asked who needs the algorithm, and what must be hard even when it is known. Awaiting
+  answer.
