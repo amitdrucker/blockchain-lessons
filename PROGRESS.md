@@ -2,7 +2,7 @@
 
 Topic: Blockchain and crypto
 Target level: 4/5 per subskill (skill default)
-Phase: teaching. Diagnostic done. Current focus: subskill 5 (blocks and the chain)
+Phase: teaching. Diagnostic done. Current focus: subskill 6 (consensus), entered from subskill 5
 Last updated: 2026-12-27
 
 ## Branch A: how blockchains work (current)
@@ -13,8 +13,8 @@ Starting levels are provisional, placed from one diagnostic question each at mos
 2. Cryptographic hash functions: 2/5 (recall check due)
 3. Public keys and digital signatures: 2/5
 4. Transactions and state (who owns what): 1/5 (not tested directly)
-5. Blocks and the chain: 2/5 (current focus)
-6. Consensus (proof of work, proof of stake, forks, finality): 1/5
+5. Blocks and the chain: 3/5
+6. Consensus (proof of work, proof of stake, forks, finality): 1/5 (current focus)
 7. Incentives and attacks: 1/5
 
 ## Branch B: what's built on top (later)
@@ -22,16 +22,16 @@ Starting levels are provisional, placed from one diagnostic question each at mos
 Ethereum and smart contracts, tokens and stablecoins, DeFi, scaling (L2s),
 security and scams.
 
-## Pending question (teaching, subskill 5)
+## Pending question (teaching, subskills 5 and 6)
 
-"There are 1,000 blocks, and each one stores the hash of the block before it. The stranger
-changes a payment in block 500 and can't find a change that keeps its hash the same. What
-is the first thing that no longer matches? And what could the stranger do to the rest of
-the history so that every stored hash checks out again?"
+"Hashes are fast, so a laptop can regenerate all of those blocks in under a second. You
+now receive two complete histories, the real one and the stranger's, and every stored
+hash checks out in both. Can the hashes alone tell you which one is real? And what could
+the network demand from every block so that regenerating 500 of them is no longer cheap?"
 
-Next step after it: a fully recomputed chain is self-consistent, so how does a newcomer
-pick the real one? Leads to consensus. Later, without warning, ask for unprompted recall
-of what a hash must guarantee (needed to raise subskill 2 to 3).
+Aim: lead to proof of work, reusing the guess-and-check idea from the 2-character hash
+and the fake-voters problem (D4). Later, without warning, ask for unprompted recall of
+what a hash must guarantee (needed to raise subskill 2 to 3).
 
 ## Misconceptions and notes
 
@@ -60,4 +60,7 @@ of what a hash must guarantee (needed to raise subskill 2 to 3).
   later before any level rise.
 - Hash check 4 (subskill 2): correct. Applied guess-and-check to a 2-character hash, about
   256 tries, infeasible at full length. Slip: wrote 16^256; it is 16^64 = 2^256.
+- Chain check 1 (subskill 5): correct. Block 501 no longer matches, and the stranger must
+  regenerate all later hashes. Raised to 3/5 (with the D5 recall). Not yet probed: that a
+  regenerated chain is self-consistent, so hashes alone do not show which is real.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).

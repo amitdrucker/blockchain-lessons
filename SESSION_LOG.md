@@ -98,3 +98,14 @@
 - Assessment: correct, with an exponent slip (16^64, which equals 2^256). Level stays 2/5
   until unprompted recall, because the property had just been explained.
 - Moved to subskill 5. Asked about changing block 500 of 1,000. Awaiting answer.
+
+### Blocks and the chain, check 1: changing block 500 of 1,000
+
+- Question: what is the first thing that no longer matches, and what could the stranger do
+  to the rest of the history so that every stored hash checks out again?
+- Answer: "since block 500 is sealed block 501 will contain a different hash for block 500
+  stranger would have to regenerate all hashes"
+- Assessment: correct (the hashes stored in blocks 501 to 1,000). Subskill 5 raised from
+  2/5 to 3/5; overall 12/35.
+- Asked how to tell two self-consistent histories apart, and how to make regenerating
+  blocks expensive. Awaiting answer.
