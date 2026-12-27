@@ -85,3 +85,16 @@
   the result by running the algorithm. Third miss on the target property, so explained it
   directly (hard to find a different input with the same hash). Level stays 2/5.
 - Re-testing from another angle: a hash cut to 2 characters. Awaiting answer.
+
+## 2026-12-27: session 2, continued
+
+### Hash functions, check 4: a hash cut to 2 characters
+
+- Question: with only 256 possible hashes, how could the attacker get a changed history
+  with the same hash, in about how many tries, and why does that fail at 64 characters?
+- Answer: "they could get it if a different input provides hash with the same 2 prefix
+  digits. this would take about 256 tries. against 64 chars it would take16^256 tries
+  which is too long"
+- Assessment: correct, with an exponent slip (16^64, which equals 2^256). Level stays 2/5
+  until unprompted recall, because the property had just been explained.
+- Moved to subskill 5. Asked about changing block 500 of 1,000. Awaiting answer.

@@ -2,18 +2,18 @@
 
 Topic: Blockchain and crypto
 Target level: 4/5 per subskill (skill default)
-Phase: teaching. Diagnostic done. Current focus: subskill 2 (hash functions)
-Last updated: 2026-12-26
+Phase: teaching. Diagnostic done. Current focus: subskill 5 (blocks and the chain)
+Last updated: 2026-12-27
 
 ## Branch A: how blockchains work (current)
 
 Starting levels are provisional, placed from one diagnostic question each at most.
 
 1. The problem: digital money without a trusted middleman: 2/5
-2. Cryptographic hash functions: 2/5 (current focus)
+2. Cryptographic hash functions: 2/5 (recall check due)
 3. Public keys and digital signatures: 2/5
 4. Transactions and state (who owns what): 1/5 (not tested directly)
-5. Blocks and the chain: 2/5
+5. Blocks and the chain: 2/5 (current focus)
 6. Consensus (proof of work, proof of stake, forks, finality): 1/5
 7. Incentives and attacks: 1/5
 
@@ -22,13 +22,16 @@ Starting levels are provisional, placed from one diagnostic question each at mos
 Ethereum and smart contracts, tokens and stablecoins, DeFi, scaling (L2s),
 security and scams.
 
-## Pending question (teaching, subskill 2)
+## Pending question (teaching, subskill 5)
 
-"Someone shortens SHA-256 to save space: they keep only the first 2 characters of the
-result. Each character has 16 possible values, so there are 256 possible hashes. The
-attacker still can't predict or steer the output. How could they get a changed history
-with the same hash anyway, about how many tries would it take, and why does that fail
-against the full 64 characters?"
+"There are 1,000 blocks, and each one stores the hash of the block before it. The stranger
+changes a payment in block 500 and can't find a change that keeps its hash the same. What
+is the first thing that no longer matches? And what could the stranger do to the rest of
+the history so that every stored hash checks out again?"
+
+Next step after it: a fully recomputed chain is self-consistent, so how does a newcomer
+pick the real one? Leads to consensus. Later, without warning, ask for unprompted recall
+of what a hash must guarantee (needed to raise subskill 2 to 3).
 
 ## Misconceptions and notes
 
@@ -55,4 +58,6 @@ against the full 64 characters?"
   Then told directly: public and fast to compute, same input gives same hash, and a
   different input with the same hash must be infeasible to find. Needs unprompted recall
   later before any level rise.
+- Hash check 4 (subskill 2): correct. Applied guess-and-check to a 2-character hash, about
+  256 tries, infeasible at full length. Slip: wrote 16^256; it is 16^64 = 2^256.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).
