@@ -109,3 +109,12 @@
   2/5 to 3/5; overall 12/35.
 - Asked how to tell two self-consistent histories apart, and how to make regenerating
   blocks expensive. Awaiting answer.
+
+### Consensus, check 1: two self-consistent histories
+
+- Question: can the hashes alone tell you which history is real, and what could the
+  network demand from every block so that regenerating 500 of them is no longer cheap?
+- Answer: "don't know"
+- Assessment: not known yet. Level stays 1/5.
+- Told that hashes alone cannot decide, then asked a narrower question using a "hash must
+  start with 00" rule. Awaiting answer.

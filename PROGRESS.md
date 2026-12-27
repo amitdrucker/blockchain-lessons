@@ -22,12 +22,12 @@ Starting levels are provisional, placed from one diagnostic question each at mos
 Ethereum and smart contracts, tokens and stablecoins, DeFi, scaling (L2s),
 security and scams.
 
-## Pending question (teaching, subskills 5 and 6)
+## Pending question (teaching, subskill 6)
 
-"Hashes are fast, so a laptop can regenerate all of those blocks in under a second. You
-now receive two complete histories, the real one and the stranger's, and every stored
-hash checks out in both. Can the hashes alone tell you which one is real? And what could
-the network demand from every block so that regenerating 500 of them is no longer cheap?"
+"New rule: a block only counts if its hash starts with 00. Each block also has a spare
+number field, and whoever makes the block can put any number there. How would you make a
+block that counts, and about how many tries would it take? Then compare: how much work is
+it for the stranger to regenerate 500 blocks, and for you to check one of them?"
 
 Aim: lead to proof of work, reusing the guess-and-check idea from the 2-character hash
 and the fake-voters problem (D4). Later, without warning, ask for unprompted recall of
@@ -63,4 +63,7 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
 - Chain check 1 (subskill 5): correct. Block 501 no longer matches, and the stranger must
   regenerate all later hashes. Raised to 3/5 (with the D5 recall). Not yet probed: that a
   regenerated chain is self-consistent, so hashes alone do not show which is real.
+- Consensus check 1 (subskill 6): "don't know". Then told that hashes alone cannot show
+  which self-consistent history is real, and given the "hash must start with 00" rule
+  with a spare number field (not yet named proof of work or nonce).
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).
