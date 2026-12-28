@@ -118,3 +118,14 @@
 - Assessment: not known yet. Level stays 1/5.
 - Told that hashes alone cannot decide, then asked a narrower question using a "hash must
   start with 00" rule. Awaiting answer.
+
+## 2026-12-28: session 2, continued
+
+### Consensus, check 2: the "hash must start with 00" rule
+
+- Question: how would you make a block that counts, in about how many tries, and how does
+  regenerating 500 blocks compare with checking one?
+- Answer: "i don't understand sorry. try explaining a little simpler"
+- Assessment: not assessed; the question packed in too much. Level stays 1/5.
+- Re-explained with a worked example (number 539 gives a hash starting with 00), then
+  asked what happens when the payment in that block is changed. Awaiting answer.

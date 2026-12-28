@@ -3,7 +3,7 @@
 Topic: Blockchain and crypto
 Target level: 4/5 per subskill (skill default)
 Phase: teaching. Diagnostic done. Current focus: subskill 6 (consensus), entered from subskill 5
-Last updated: 2026-12-27
+Last updated: 2026-12-28
 
 ## Branch A: how blockchains work (current)
 
@@ -24,10 +24,12 @@ security and scams.
 
 ## Pending question (teaching, subskill 6)
 
-"New rule: a block only counts if its hash starts with 00. Each block also has a spare
-number field, and whoever makes the block can put any number there. How would you make a
-block that counts, and about how many tries would it take? Then compare: how much work is
-it for the stranger to regenerate 500 blocks, and for you to check one of them?"
+"The finished block is 'Alice pays Bob 5, number: 539', and its hash starts with 00, so it
+counts. The stranger changes the 5 to a 6 and leaves the number at 539. Will the block
+still count? If not, what does the stranger have to do to make it count again?"
+
+Real SHA-256 values: with 5, number 539 is the first that gives 00 (0048bd45...); with 6,
+the first is 1316 (00e11356...). Next: cost for 500 blocks, versus one hash to check.
 
 Aim: lead to proof of work, reusing the guess-and-check idea from the 2-character hash
 and the fake-voters problem (D4). Later, without warning, ask for unprompted recall of
@@ -66,4 +68,6 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
 - Consensus check 1 (subskill 6): "don't know". Then told that hashes alone cannot show
   which self-consistent history is real, and given the "hash must start with 00" rule
   with a spare number field (not yet named proof of work or nonce).
+- The abstract "00" question had too many parts at once. Asked for a simpler explanation;
+  switched to a worked example with real hashes and one small question.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).
