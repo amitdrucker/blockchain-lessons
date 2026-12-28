@@ -24,9 +24,9 @@ security and scams.
 
 ## Pending question (teaching, subskill 6)
 
-"It took the stranger 1,316 tries to find a number that works. They send you the finished
-block: 'Alice pays Bob 6, number: 1316'. How many hashes do you have to compute to check
-that it follows the 00 rule, and why?"
+"Look at only this one block. You have its full text, 'Alice pays Bob 6, number: 1316', and
+a program that computes SHA-256. What do you do, step by step, to find out whether its
+hash starts with 00?"
 
 Next: redoing blocks 500 to 1,000 while the honest network keeps adding blocks, leading to
 "follow the chain with the most work".
@@ -72,4 +72,7 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
   switched to a worked example with real hashes and one small question.
 - Consensus check 3 (subskill 6): correct. A changed block needs a new number found by
   trying again. Told the names "proof of work" and "nonce" afterwards.
+- Consensus check 4 (subskill 6): not correct for the question asked. Said checking one
+  block takes "all the hashes before this block"; mixes checking one block with checking
+  the whole history (or with repeating the guesses). Check cost = one hash not yet seen.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).

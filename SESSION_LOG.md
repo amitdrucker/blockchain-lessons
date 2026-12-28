@@ -138,3 +138,12 @@
 - Assessment: correct. Level stays 1/5 until the idea is used in a new situation.
 - Introduced the terms proof of work and nonce. Asked how many hashes it takes to check a
   finished block. Awaiting answer.
+
+### Consensus, check 4: the cost of checking a finished block
+
+- Question: it took 1,316 tries to find the number. How many hashes do you compute to
+  check that the finished block follows the 00 rule, and why?
+- Answer: "all the hashes before this block?"
+- Assessment: not correct for one block. Checking the whole history does need the earlier
+  blocks too, but the 00 rule for one block does not. Level stays 1/5.
+- Asked for the steps to check just this block. Awaiting answer.
