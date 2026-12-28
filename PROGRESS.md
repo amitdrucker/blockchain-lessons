@@ -24,12 +24,12 @@ security and scams.
 
 ## Pending question (teaching, subskill 6)
 
-"The finished block is 'Alice pays Bob 5, number: 539', and its hash starts with 00, so it
-counts. The stranger changes the 5 to a 6 and leaves the number at 539. Will the block
-still count? If not, what does the stranger have to do to make it count again?"
+"It took the stranger 1,316 tries to find a number that works. They send you the finished
+block: 'Alice pays Bob 6, number: 1316'. How many hashes do you have to compute to check
+that it follows the 00 rule, and why?"
 
-Real SHA-256 values: with 5, number 539 is the first that gives 00 (0048bd45...); with 6,
-the first is 1316 (00e11356...). Next: cost for 500 blocks, versus one hash to check.
+Next: redoing blocks 500 to 1,000 while the honest network keeps adding blocks, leading to
+"follow the chain with the most work".
 
 Aim: lead to proof of work, reusing the guess-and-check idea from the 2-character hash
 and the fake-voters problem (D4). Later, without warning, ask for unprompted recall of
@@ -70,4 +70,6 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
   with a spare number field (not yet named proof of work or nonce).
 - The abstract "00" question had too many parts at once. Asked for a simpler explanation;
   switched to a worked example with real hashes and one small question.
+- Consensus check 3 (subskill 6): correct. A changed block needs a new number found by
+  trying again. Told the names "proof of work" and "nonce" afterwards.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).

@@ -129,3 +129,12 @@
 - Assessment: not assessed; the question packed in too much. Level stays 1/5.
 - Re-explained with a worked example (number 539 gives a hash starting with 00), then
   asked what happens when the payment in that block is changed. Awaiting answer.
+
+### Consensus, check 3: changing a finished block
+
+- Question: the stranger changes the 5 to a 6 and leaves the number at 539. Will the block
+  still count, and if not, what must the stranger do?
+- Answer: "he needs to find a number that will result in 00 prevfix hash"
+- Assessment: correct. Level stays 1/5 until the idea is used in a new situation.
+- Introduced the terms proof of work and nonce. Asked how many hashes it takes to check a
+  finished block. Awaiting answer.
