@@ -184,3 +184,11 @@
 - Assessment: incorrect. This carries over the one-vote-per-machine rule; under proof of
   work, guessing power counts. Levels unchanged.
 - Asked how many guesses the fake machines make together. Awaiting answer.
+
+### Consensus and attacks, check 9: splitting one laptop
+
+- Question: a laptop makes 1,000,000 guesses per second and is split into 10,000 fake
+  machines. How many guesses do they make together, and does she find blocks any faster?
+- Answer: "nope"
+- Assessment: correct, but the total and the reason were not stated. Levels unchanged.
+- Asked what Alice would actually need instead. Awaiting answer.

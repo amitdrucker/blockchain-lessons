@@ -24,12 +24,12 @@ security and scams.
 
 ## Pending question (teaching, subskills 6 and 7)
 
-"Alice's laptop can make 1,000,000 guesses per second in total. She splits it into 10,000
-fake machines, all running on that same laptop. How many guesses per second can all her
-fake machines make together? So does she find new blocks any faster than before?"
+"So fake machines don't help. What would Alice actually need in order to get her own
+version of history accepted, and why is that so much harder to get than fake machines?"
 
-Next: what changes if Alice really has more computing power than everyone else (51%
-attack), then return to Alice paying both Bob and Carol (forks and confirmations).
+Next: what an attacker with most of the computing power can and cannot do (51% attack;
+they still cannot forge signatures), then return to Alice paying both Bob and Carol
+(forks and confirmations).
 
 Aim: lead to proof of work, reusing the guess-and-check idea from the 2-character hash
 and the fake-voters problem (D4). Later, without warning, ask for unprompted recall of
@@ -84,4 +84,6 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
 - Fake machines check 1 (subskills 6, 7): incorrect. Said a majority of machines wins, as
   in the one-vote-per-computer system. Misconception to clear: what counts under proof of
   work is guesses per second, not the number of machines (attempt 1).
+- Fake machines check 2 (subskills 6, 7): correct but one word ("nope"), no reasoning given.
+  Have the learner state the reason in their own words before raising any level.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).
