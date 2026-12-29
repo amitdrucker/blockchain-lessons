@@ -3,7 +3,7 @@
 Topic: Blockchain and crypto
 Target level: 4/5 per subskill (skill default)
 Phase: teaching. Diagnostic done. Current focus: subskill 6 (consensus), entered from subskill 5
-Last updated: 2026-12-28
+Last updated: 2026-12-29
 
 ## Branch A: how blockchains work (current)
 
@@ -24,12 +24,13 @@ security and scams.
 
 ## Pending question (teaching, subskill 6)
 
-"Look at only this one block. You have its full text, 'Alice pays Bob 6, number: 1316', and
-a program that computes SHA-256. What do you do, step by step, to find out whether its
-hash starts with 00?"
+"The real chain has 1,000 blocks. The stranger changes block 500, so they must find new
+numbers for blocks 500 to 1,000. The stranger has one computer. Meanwhile, thousands of
+honest computers keep adding new blocks to the real chain. Can the stranger's chain ever
+catch up with the real one? Why or why not?"
 
-Next: redoing blocks 500 to 1,000 while the honest network keeps adding blocks, leading to
-"follow the chain with the most work".
+Next: the rule for choosing between two valid chains (most work, usually the longest),
+then what happens if the attacker has more than half of the computing power.
 
 Aim: lead to proof of work, reusing the guess-and-check idea from the 2-character hash
 and the fake-voters problem (D4). Later, without warning, ask for unprompted recall of
@@ -75,4 +76,6 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
 - Consensus check 4 (subskill 6): not correct for the question asked. Said checking one
   block takes "all the hashes before this block"; mixes checking one block with checking
   the whole history (or with repeating the guesses). Check cost = one hash not yet seen.
+- Consensus check 5 (subskill 6): correct after a narrower question. Checking one block
+  means running the hash once. Re-check the make/check cost gap unprompted later.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).

@@ -147,3 +147,13 @@
 - Assessment: not correct for one block. Checking the whole history does need the earlier
   blocks too, but the 00 rule for one block does not. Level stays 1/5.
 - Asked for the steps to check just this block. Awaiting answer.
+
+## 2026-12-29: session 2, continued
+
+### Consensus, check 5: steps to check one block
+
+- Question: you have the block's full text and a SHA-256 program. What do you do, step by
+  step, to find out whether its hash starts with 00?
+- Answer: "run the hash algo with the "alice pays..." string"
+- Assessment: correct. One hash is enough. Level stays 1/5 until used in a new situation.
+- Asked whether a lone attacker can catch up with the honest chain. Awaiting answer.
