@@ -167,3 +167,11 @@
 - Assessment: correct, and the stranger is in fact slower than that. Subskill 6 raised from 1/5
   to 2/5; overall 13/35.
 - Asked which of two valid histories to trust. Awaiting answer.
+
+### Consensus, check 7: choosing between two valid histories
+
+- Question: one history has 1,400 blocks and the other 700, and both pass every check.
+  Which do you trust, and what does its length tell you?
+- Answer: "i guess the 1400 blocks because it's proof of work that it got bigger"
+- Assessment: correct. Level stays 2/5 until it holds up in a harder case.
+- Asked whether 10,000 fake machines on one laptop help Alice now. Awaiting answer.

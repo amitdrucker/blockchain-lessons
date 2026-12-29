@@ -22,14 +22,15 @@ Starting levels are provisional, placed from one diagnostic question each at mos
 Ethereum and smart contracts, tokens and stablecoins, DeFi, scaling (L2s),
 security and scams.
 
-## Pending question (teaching, subskill 6)
+## Pending question (teaching, subskills 6 and 7)
 
-"You're new to the network and receive two different histories. One has 1,400 blocks and
-the other has 700. In both, every stored hash matches and every block's hash starts with
-00. Which one do you trust, and what does its length tell you?"
+"Earlier you broke the majority vote by having Alice create lots of fake machines. Now the
+network uses proof of work and trusts the longest chain. Alice runs 10,000 fake machines,
+all on her one laptop. Does that help her get her own version of history accepted? Why or
+why not?"
 
-Next: what changes if the stranger has more computing power than everyone else (51%
-attack), then return to Alice paying both Bob and Carol, and to the fake-voters problem.
+Next: what changes if Alice really has more computing power than everyone else (51%
+attack), then return to Alice paying both Bob and Carol (forks and confirmations).
 
 Aim: lead to proof of work, reusing the guess-and-check idea from the 2-character hash
 and the fake-voters problem (D4). Later, without warning, ask for unprompted recall of
@@ -79,4 +80,6 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
   means running the hash once. Re-check the make/check cost gap unprompted later.
 - Consensus check 6 (subskill 6): correct. At equal pace the stranger never closes the gap.
   Raised to 2/5. Not yet stated: pace depends on share of total computing power.
+- Consensus check 7 (subskill 6): correct, with some hesitation. Trusts the longer chain
+  because its length is evidence of work. Told: precisely, the rule is most total work.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).
