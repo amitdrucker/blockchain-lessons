@@ -157,3 +157,13 @@
 - Answer: "run the hash algo with the "alice pays..." string"
 - Assessment: correct. One hash is enough. Level stays 1/5 until used in a new situation.
 - Asked whether a lone attacker can catch up with the honest chain. Awaiting answer.
+
+### Consensus, check 6: can the stranger catch up?
+
+- Question: the stranger redoes blocks 500 to 1,000 on one computer while thousands of
+  honest computers extend the real chain. Can the stranger's chain ever catch up?
+- Answer: "if its the same pace to add a new block and to recreate by the stranger then he
+  will never reach to the actual block list"
+- Assessment: correct, and the stranger is in fact slower than that. Subskill 6 raised from 1/5
+  to 2/5; overall 13/35.
+- Asked which of two valid histories to trust. Awaiting answer.

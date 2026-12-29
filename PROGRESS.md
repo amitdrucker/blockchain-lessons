@@ -14,7 +14,7 @@ Starting levels are provisional, placed from one diagnostic question each at mos
 3. Public keys and digital signatures: 2/5
 4. Transactions and state (who owns what): 1/5 (not tested directly)
 5. Blocks and the chain: 3/5
-6. Consensus (proof of work, proof of stake, forks, finality): 1/5 (current focus)
+6. Consensus (proof of work, proof of stake, forks, finality): 2/5 (current focus)
 7. Incentives and attacks: 1/5
 
 ## Branch B: what's built on top (later)
@@ -24,13 +24,12 @@ security and scams.
 
 ## Pending question (teaching, subskill 6)
 
-"The real chain has 1,000 blocks. The stranger changes block 500, so they must find new
-numbers for blocks 500 to 1,000. The stranger has one computer. Meanwhile, thousands of
-honest computers keep adding new blocks to the real chain. Can the stranger's chain ever
-catch up with the real one? Why or why not?"
+"You're new to the network and receive two different histories. One has 1,400 blocks and
+the other has 700. In both, every stored hash matches and every block's hash starts with
+00. Which one do you trust, and what does its length tell you?"
 
-Next: the rule for choosing between two valid chains (most work, usually the longest),
-then what happens if the attacker has more than half of the computing power.
+Next: what changes if the stranger has more computing power than everyone else (51%
+attack), then return to Alice paying both Bob and Carol, and to the fake-voters problem.
 
 Aim: lead to proof of work, reusing the guess-and-check idea from the 2-character hash
 and the fake-voters problem (D4). Later, without warning, ask for unprompted recall of
@@ -78,4 +77,6 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
   the whole history (or with repeating the guesses). Check cost = one hash not yet seen.
 - Consensus check 5 (subskill 6): correct after a narrower question. Checking one block
   means running the hash once. Re-check the make/check cost gap unprompted later.
+- Consensus check 6 (subskill 6): correct. At equal pace the stranger never closes the gap.
+  Raised to 2/5. Not yet stated: pace depends on share of total computing power.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).
