@@ -24,10 +24,9 @@ security and scams.
 
 ## Pending question (teaching, subskills 6 and 7)
 
-"Earlier you broke the majority vote by having Alice create lots of fake machines. Now the
-network uses proof of work and trusts the longest chain. Alice runs 10,000 fake machines,
-all on her one laptop. Does that help her get her own version of history accepted? Why or
-why not?"
+"Alice's laptop can make 1,000,000 guesses per second in total. She splits it into 10,000
+fake machines, all running on that same laptop. How many guesses per second can all her
+fake machines make together? So does she find new blocks any faster than before?"
 
 Next: what changes if Alice really has more computing power than everyone else (51%
 attack), then return to Alice paying both Bob and Carol (forks and confirmations).
@@ -82,4 +81,7 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
   Raised to 2/5. Not yet stated: pace depends on share of total computing power.
 - Consensus check 7 (subskill 6): correct, with some hesitation. Trusts the longer chain
   because its length is evidence of work. Told: precisely, the rule is most total work.
+- Fake machines check 1 (subskills 6, 7): incorrect. Said a majority of machines wins, as
+  in the one-vote-per-computer system. Misconception to clear: what counts under proof of
+  work is guesses per second, not the number of machines (attempt 1).
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).

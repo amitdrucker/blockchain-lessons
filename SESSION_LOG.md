@@ -175,3 +175,12 @@
 - Answer: "i guess the 1400 blocks because it's proof of work that it got bigger"
 - Assessment: correct. Level stays 2/5 until it holds up in a harder case.
 - Asked whether 10,000 fake machines on one laptop help Alice now. Awaiting answer.
+
+### Consensus and attacks, check 8: fake machines under proof of work
+
+- Question: the network now uses proof of work and trusts the longest chain. Do 10,000
+  fake machines on one laptop help Alice get her history accepted?
+- Answer: "i guess so.. if she has majority machines her choice wins"
+- Assessment: incorrect. This carries over the one-vote-per-machine rule; under proof of
+  work, guessing power counts. Levels unchanged.
+- Asked how many guesses the fake machines make together. Awaiting answer.
