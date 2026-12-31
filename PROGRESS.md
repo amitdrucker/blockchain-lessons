@@ -2,7 +2,7 @@
 
 Topic: Blockchain and crypto
 Target level: 4/5 per subskill (skill default)
-Phase: teaching. Diagnostic done. Current focus: subskill 7 (attacks), with subskill 3 (signatures)
+Phase: teaching. Diagnostic done. Current focus: subskill 3 (signatures), then subskill 7 (attacks)
 Last updated: 2026-12-31
 
 ## Branch A: how blockchains work (current)
@@ -11,11 +11,11 @@ Starting levels are provisional, placed from one diagnostic question each at mos
 
 1. The problem: digital money without a trusted middleman: 2/5
 2. Cryptographic hash functions: 2/5 (recall check due)
-3. Public keys and digital signatures: 2/5
+3. Public keys and digital signatures: 3/5 (current focus)
 4. Transactions and state (who owns what): 1/5 (not tested directly)
 5. Blocks and the chain: 3/5
 6. Consensus (proof of work, proof of stake, forks, finality): 3/5
-7. Incentives and attacks: 2/5 (current focus)
+7. Incentives and attacks: 2/5
 
 ## Branch B: what's built on top (later)
 
@@ -24,13 +24,13 @@ security and scams.
 
 ## Pending question (teaching, subskills 3 and 7)
 
-"In your very first lesson I asked how Alice can prove that a payment message really comes
-from her, with no password and no bank. What did she have to do to the message? Now look
-at 'Bob pays Alice 20', which Alice wrote herself. What is missing from it, and why can't
-Alice add it?"
+"Last week Bob really did sign a message: 'Bob pays Alice 5'. Alice still has it. She copies
+Bob's signature from that message and attaches it to a new one: 'Bob pays Alice 20'. When
+the others check it with Bob's public key, does it pass? Why or why not?"
 
-Next: how others verify a signature with the public key (gap from D2), then what a
-majority attacker can do: undo her own payment to Bob (double spend, confirmations).
+Next: replaying the exact same signed message a second time (leads to subskill 4), then
+what a majority attacker can do: undo her own payment to Bob (double spend,
+confirmations).
 
 Aim: lead to proof of work, reusing the guess-and-check idea from the 2-character hash
 and the fake-voters problem (D4). Later, without warning, ask for unprompted recall of
@@ -98,4 +98,7 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
 - Forged payment check 1 (subskills 3, 7): incorrect. Thought the others cannot tell that
   Bob did not pay. Did not connect private-key signing (D2) to checking a block (attempt
   1).
+- Forged payment check 2 (subskill 3): correct. Bob must sign with his private key and
+  others use his public key. Raised to 3/5. Said the public key "opens" the message; told
+  that nothing is hidden and the key only checks the signature. Watch for this again.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).

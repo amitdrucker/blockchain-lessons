@@ -221,3 +221,13 @@
 - Assessment: incorrect. True for the block rules covered so far, but Bob's signature is
   missing. Levels unchanged.
 - Asked for recall of signing from diagnostic 2, then what is missing here. Awaiting answer.
+
+### Signatures and attacks, check 2: what the forged payment lacks
+
+- Question: what did Alice have to do to prove a message is hers, what is missing from
+  "Bob pays Alice 20", and why can't Alice add it?
+- Answer: "bob needs to sign it with his private key so bobs public key would open this
+  message"
+- Assessment: correct. Verification with the public key was not prompted. "Open" suggests
+  encryption, so clarified it. Subskill 3 raised from 2/5 to 3/5; overall 16/35.
+- Asked about copying an old signature onto a new message. Awaiting answer.
