@@ -203,3 +203,12 @@
 - Assessment: correct; the "why harder" half was not answered. Subskill 6 raised from 2/5
   to 3/5 and subskill 7 from 1/5 to 2/5; overall 15/35.
 - Asked whether a majority attacker can take Bob's coins. Awaiting answer.
+
+### Learner question: who makes a block?
+
+- Learner asked: "let's take a couple of steps back. someone is signing a block by being
+  the first to give it hash? does he gets something for it? does he gets to decide what's
+  written in the block?"
+- Explained mining, the block reward and fees, and what a miner can and cannot choose.
+  Not an assessment; levels unchanged.
+- Asked the "Bob pays Alice 20" question again from the miner's side. Awaiting answer.

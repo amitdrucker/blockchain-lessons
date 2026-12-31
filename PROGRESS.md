@@ -24,9 +24,9 @@ security and scams.
 
 ## Pending question (teaching, subskills 3 and 7)
 
-"Suppose Alice really does get more computing power than everyone else combined. Bob has 20
-coins, and she wants them. Can she make a block that says 'Bob pays Alice 20' and get the
-network to accept it? Why or why not?"
+"Alice is a miner and has just found a number that works for her block. In it she has
+written 'Bob pays Alice 20', but Bob knows nothing about it. The other computers receive
+her block. What happens, and how can they tell?"
 
 Next: how others verify a signature with the public key (gap from D2), then what a
 majority attacker can do: undo her own payment to Bob (double spend, confirmations).
@@ -90,4 +90,8 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
   machines" misconception. Raised subskill 6 to 3/5 and subskill 7 to 2/5. Did not say why
   computing power is hard to get; told (real hardware and electricity). Proof of stake,
   forks and finality are still untouched.
+- Learner asked to step back: who makes a block, what they get, what they control. Told
+  directly: mining, reward (new coins plus fees), miners choose and order transactions but
+  others reject invalid blocks. Was using "signing" for making a block; distinguished it
+  from signing a transaction. Re-check mining versus signing, and the reward, later.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).
