@@ -212,3 +212,12 @@
 - Explained mining, the block reward and fees, and what a miner can and cannot choose.
   Not an assessment; levels unchanged.
 - Asked the "Bob pays Alice 20" question again from the miner's side. Awaiting answer.
+
+### Signatures and attacks, check 1: a forged payment in a mined block
+
+- Question: Alice mines a block containing "Bob pays Alice 20", which Bob knows nothing
+  about. What happens when the others receive it, and how can they tell?
+- Answer: "currently they cannot and may think he did pay"
+- Assessment: incorrect. True for the block rules covered so far, but Bob's signature is
+  missing. Levels unchanged.
+- Asked for recall of signing from diagnostic 2, then what is missing here. Awaiting answer.

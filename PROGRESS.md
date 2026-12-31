@@ -24,9 +24,10 @@ security and scams.
 
 ## Pending question (teaching, subskills 3 and 7)
 
-"Alice is a miner and has just found a number that works for her block. In it she has
-written 'Bob pays Alice 20', but Bob knows nothing about it. The other computers receive
-her block. What happens, and how can they tell?"
+"In your very first lesson I asked how Alice can prove that a payment message really comes
+from her, with no password and no bank. What did she have to do to the message? Now look
+at 'Bob pays Alice 20', which Alice wrote herself. What is missing from it, and why can't
+Alice add it?"
 
 Next: how others verify a signature with the public key (gap from D2), then what a
 majority attacker can do: undo her own payment to Bob (double spend, confirmations).
@@ -94,4 +95,7 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
   directly: mining, reward (new coins plus fees), miners choose and order transactions but
   others reject invalid blocks. Was using "signing" for making a block; distinguished it
   from signing a transaction. Re-check mining versus signing, and the reward, later.
+- Forged payment check 1 (subskills 3, 7): incorrect. Thought the others cannot tell that
+  Bob did not pay. Did not connect private-key signing (D2) to checking a block (attempt
+  1).
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).
