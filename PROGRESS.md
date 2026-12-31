@@ -2,8 +2,8 @@
 
 Topic: Blockchain and crypto
 Target level: 4/5 per subskill (skill default)
-Phase: teaching. Diagnostic done. Current focus: subskill 6 (consensus), entered from subskill 5
-Last updated: 2026-12-29
+Phase: teaching. Diagnostic done. Current focus: subskill 7 (attacks), with subskill 3 (signatures)
+Last updated: 2026-12-31
 
 ## Branch A: how blockchains work (current)
 
@@ -14,22 +14,22 @@ Starting levels are provisional, placed from one diagnostic question each at mos
 3. Public keys and digital signatures: 2/5
 4. Transactions and state (who owns what): 1/5 (not tested directly)
 5. Blocks and the chain: 3/5
-6. Consensus (proof of work, proof of stake, forks, finality): 2/5 (current focus)
-7. Incentives and attacks: 1/5
+6. Consensus (proof of work, proof of stake, forks, finality): 3/5
+7. Incentives and attacks: 2/5 (current focus)
 
 ## Branch B: what's built on top (later)
 
 Ethereum and smart contracts, tokens and stablecoins, DeFi, scaling (L2s),
 security and scams.
 
-## Pending question (teaching, subskills 6 and 7)
+## Pending question (teaching, subskills 3 and 7)
 
-"So fake machines don't help. What would Alice actually need in order to get her own
-version of history accepted, and why is that so much harder to get than fake machines?"
+"Suppose Alice really does get more computing power than everyone else combined. Bob has 20
+coins, and she wants them. Can she make a block that says 'Bob pays Alice 20' and get the
+network to accept it? Why or why not?"
 
-Next: what an attacker with most of the computing power can and cannot do (51% attack;
-they still cannot forge signatures), then return to Alice paying both Bob and Carol
-(forks and confirmations).
+Next: how others verify a signature with the public key (gap from D2), then what a
+majority attacker can do: undo her own payment to Bob (double spend, confirmations).
 
 Aim: lead to proof of work, reusing the guess-and-check idea from the 2-character hash
 and the fake-voters problem (D4). Later, without warning, ask for unprompted recall of
@@ -86,4 +86,8 @@ what a hash must guarantee (needed to raise subskill 2 to 3).
   work is guesses per second, not the number of machines (attempt 1).
 - Fake machines check 2 (subskills 6, 7): correct but one word ("nope"), no reasoning given.
   Have the learner state the reason in their own words before raising any level.
+- Majority attack check 1 (subskills 6, 7): correct, in own words. Clears the "majority of
+  machines" misconception. Raised subskill 6 to 3/5 and subskill 7 to 2/5. Did not say why
+  computing power is hard to get; told (real hardware and electricity). Proof of stake,
+  forks and finality are still untouched.
 - Learner does not want auto-suggested prompts (disabled in `.claude/settings.json`).

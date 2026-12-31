@@ -192,3 +192,14 @@
 - Answer: "nope"
 - Assessment: correct, but the total and the reason were not stated. Levels unchanged.
 - Asked what Alice would actually need instead. Awaiting answer.
+
+## 2026-12-31: session 2, continued
+
+### Consensus and attacks, check 10: what Alice actually needs
+
+- Question: fake machines don't help. What would Alice actually need to get her version of
+  history accepted, and why is that so much harder to get?
+- Answer: "she will need more compute power than all other computers generating new blocks"
+- Assessment: correct; the "why harder" half was not answered. Subskill 6 raised from 2/5
+  to 3/5 and subskill 7 from 1/5 to 2/5; overall 15/35.
+- Asked whether a majority attacker can take Bob's coins. Awaiting answer.
